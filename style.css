@@ -1,0 +1,172 @@
+@font-face {
+  font-family: Outfit;
+  src: url("Outfit.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Young Serif";
+  src: url("YoungSerif.ttf") format("truetype");
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 48px 20px;
+  background-color: #f3e5d8;
+  color: #5f5149;
+  font-family: Outfit, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.recipe {
+  max-width: 700px;
+  margin: auto;
+  padding: 32px;
+  background-color: white;
+  border-radius: 18px;
+}
+
+.recipe-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+h1, h2 {
+  font-family: "Young Serif", Georgia, serif;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+h1 {
+  color: #302b28;
+  font-size: 36px;
+  margin: 24px 0 16px;
+}
+
+h2 {
+  color: #854632;
+  font-size: 27px;
+  margin: 0 0 14px;
+}
+
+p {
+  margin: 0 0 18px;
+}
+
+.preparation {
+  background-color: #fff5fa;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.preparation h2 {
+  font-family: Outfit, Arial, sans-serif;
+  font-size: 20px;
+  color: #7b284f;
+  font-weight: 600;
+}
+
+ul, ol {
+  padding-left: 24px;
+  margin: 0;
+}
+
+li {
+  padding-left: 8px;
+  margin-bottom: 8px;
+}
+
+li:last-child {
+  margin-bottom: 0;
+}
+
+li::marker {
+  color: #854632;
+  font-weight: bold;
+}
+
+.preparation li::marker {
+  color: #7b284f;
+}
+
+.ingredients, .instructions {
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e4ddd7;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px 20px;
+  text-align: left;
+  border-bottom: 1px solid #e4ddd7;
+}
+
+th {
+  width: 50%;
+  font-weight: normal;
+}
+
+td {
+  color: #854632;
+  font-weight: 700;
+}
+
+tr:last-child th, tr:last-child td {
+  border-bottom: none;
+}
+
+footer {
+  margin-top: 24px;
+  border-top: 1px solid #e4ddd7;
+  padding-top: 16px;
+  font-size: 13px;
+  text-align: center;
+}
+
+footer p {
+  margin: 4px 0;
+}
+
+footer a {
+  color: #854632;
+}
+
+/* Smaller screens need less padding and a smaller title. */
+@media (max-width: 600px) {
+  body {
+    padding: 0;
+    background-color: white;
+  }
+
+  .recipe {
+    border-radius: 0;
+    padding: 20px 24px 28px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  .preparation {
+    padding: 16px;
+  }
+}
